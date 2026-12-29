@@ -24,13 +24,8 @@ function App() {
           setWeather(result[0])
           
         } else {
-
           alert("It is not the city that you searched! ")
-
         }
-
-
-        console.log(response.data);
 
       } else {
         alert("There is not any city to check its weather! ")
@@ -38,7 +33,6 @@ function App() {
 
     } catch (error) {
       console.log(error);
-
     }
 
 
@@ -48,12 +42,12 @@ function App() {
 
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-yellow-100 via-orange-100 to-pink-100 flex items-center justify-center p-4">
+    <div className="min-h-screen bg-linear-to-br from-yellow-100 via-orange-100 to-pink-100 flex items-center justify-center p-4">
       {/* Main Card */}
       <div className="w-full max-w-md bg-white/80 backdrop-blur-sm rounded-3xl shadow-xl overflow-hidden border border-white/50">
 
         {/* Header with app name and smile */}
-        <div className="bg-gradient-to-r from-yellow-400 to-orange-400 px-6 py-4">
+        <div className="bg-linear-to-r from-yellow-400 to-orange-400 px-6 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <span className="text-2xl">😊</span>
@@ -79,7 +73,7 @@ function App() {
 
           <button
             type="submit"
-            className="px-5 py-3 rounded-2xl bg-gradient-to-r from-yellow-400 to-orange-400 text-orange-900 font-semibold text-sm hover:from-yellow-500 hover:to-orange-500 transition-all shadow-sm"
+            className="px-5 py-3 rounded-2xl bg-linear-to-r from-yellow-400 to-orange-400 text-orange-900 font-semibold text-sm hover:from-yellow-500 hover:to-orange-500 transition-all shadow-sm"
           >
             Search
           </button>
@@ -149,7 +143,7 @@ function App() {
           <>
             {/* Empty State */}
             <div className="px-6 pt-6 pb-6 flex flex-col items-center justify-center text-center">
-              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-200 to-orange-200 flex items-center justify-center shadow-inner mb-4">
+              <div className="w-24 h-24 rounded-full bg-linear-to-br from-yellow-200 to-orange-200 flex items-center justify-center shadow-inner mb-4">
                 <span className="text-5xl">🌤️</span>
               </div>
               <h2 className="text-lg font-bold text-gray-800">
@@ -170,7 +164,7 @@ function App() {
 
 
         {/* Footer with smile */}
-        <div className="bg-gradient-to-r from-yellow-400 to-orange-400 px-6 py-3 text-center">
+        <div className="bg-linear-to-r from-yellow-400 to-orange-400 px-6 py-3 text-center">
           <p className="text-orange-900 text-sm font-medium flex items-center justify-center gap-1">
             <span>☀️</span> Have a smiley day! <span>😊</span>
           </p>
