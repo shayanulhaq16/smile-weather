@@ -11,16 +11,35 @@ function App() {
     e.preventDefault();
 
 
-    if (cityRef.current.value.trim()) {
+    try {
 
-      const response = await axios(`https://geocoding-api.open-meteo.com/v1/search?name=${cityRef.current.value.trim()}&count=1`);
-      setWeather(response.data?.results[0])
+      if (cityRef.current.value.trim()) {
+
+        const response = await axios(`https://geocoding-api.open-meteo.com/v1/search?name=${cityRef.current.value.trim()}&count=1`);
+
+        const result = response?.data?.results;
+
+        if (result) {
+
+          setWeather(result[0])
+          
+        } else {
+
+          alert("It is not the city that you searched! ")
+
+        }
 
 
-    } else {
-      alert("There is not any city to check its weather! ")
+        console.log(response.data);
+
+      } else {
+        alert("There is not any city to check its weather! ")
+      }
+
+    } catch (error) {
+      console.log(error);
+
     }
-
 
 
   }
